@@ -1,25 +1,26 @@
 import { useState } from "react";
 
 import "./App.css";
-import Equation from "./components/Equation.jsx";
+import Equations from "./components/Equations.jsx";
 import NumberSelector from "./components/NumberSelector.jsx";
+import BottomControls from "./components/BottomControls.jsx";
 
 function App() {
-    
+
     // From: https://stackoverflow.com/a/2450976/2652904
     function shuffle(array) {
-        let currentIndex = array.length,  randomIndex;
-      
+        let currentIndex = array.length, randomIndex;
+
         // While there remain elements to shuffle.
         while (currentIndex > 0) {
-      
-          // Pick a remaining element.
-          randomIndex = Math.floor(Math.random() * currentIndex);
-          currentIndex--;
-      
-          // And swap it with the current element.
-          [array[currentIndex], array[randomIndex]] = [
-            array[randomIndex], array[currentIndex]];
+
+            // Pick a remaining element.
+            randomIndex = Math.floor(Math.random() * currentIndex);
+            currentIndex--;
+
+            // And swap it with the current element.
+            [array[currentIndex], array[randomIndex]] = [
+                array[randomIndex], array[currentIndex]];
         }
 
         return array;
@@ -54,10 +55,10 @@ function App() {
         });
     }
 
-    function onCheck() {
+    function handleCheck() {
         setEquations((prevEquations) => {
             const newEquations = [...prevEquations];
-           
+
             for (const eq of newEquations)
                 eq.showResult = true;
 
@@ -68,21 +69,8 @@ function App() {
     return (
         <div id="main-area">
             <NumberSelector onSelect={handleSelectTimesNumber} />
-            <section id="equations">
-                {equations.map((eq, idx) => (
-                    <Equation
-                        key={idx}
-                        index={idx}
-                        equation={eq}
-                        onChangeAnswer={handleChangeAnswer}
-                    />
-                ))}
-            </section>
-            <section id="bottom-controls">
-                <button id="button-check" type="button" onClick={onCheck}>
-                    CHECK
-                </button>
-            </section>
+            <Equations equations={equations} onChangeAnswer={handleChangeAnswer} />
+            <BottomControls onCheck={handleCheck} />
         </div>
     );
 }
