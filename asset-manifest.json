@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/multiplichecker/static/css/main.800fbb0f.css",
+    "main.js": "/multiplichecker/static/js/main.f1238beb.js",
+    "static/js/453.6a6f07a3.chunk.js": "/multiplichecker/static/js/453.6a6f07a3.chunk.js",
+    "static/media/question.png": "/multiplichecker/static/media/question.d449a31cb5d9c724e62b.png",
+    "static/media/cross.png": "/multiplichecker/static/media/cross.1583723861a66fb05605.png",
+    "static/media/check.png": "/multiplichecker/static/media/check.6f298cca57a5a8b36055.png",
+    "index.html": "/multiplichecker/index.html",
+    "main.800fbb0f.css.map": "/multiplichecker/static/css/main.800fbb0f.css.map",
+    "main.f1238beb.js.map": "/multiplichecker/static/js/main.f1238beb.js.map",
+    "453.6a6f07a3.chunk.js.map": "/multiplichecker/static/js/453.6a6f07a3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.800fbb0f.css",
+    "static/js/main.f1238beb.js"
+  ]
+}
